@@ -1,0 +1,17 @@
+pandas
+
+pyarrow
+
+requests
+
+python-dotenv
+
+google-cloud-storage
+
+google-cloud-bigquery
+
+prefect
+
+pydantic
+
+pytest
