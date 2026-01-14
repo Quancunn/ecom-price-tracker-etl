@@ -1,0 +1,11 @@
+.env
+
+__pycache__/
+
+.venv/
+
+.pytest_cache/
+
+data/ (trừ data/sample/)
+
+*.log
